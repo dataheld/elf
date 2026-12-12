@@ -6,7 +6,6 @@
 cache/
 .library
 
-# nullkomma:git:start
 *.Rcheck/
 .RData
 .Rhistory
@@ -14,15 +13,17 @@ cache/
 .Ruserdata
 /man/*.Rd
 /docs/
-.R/library/
 result
 result-*
 .direnv/
 /.nullkomma/cloudflare/
 /.nullkomma/gcroots/
+/.agents/skills/nk-audit-output
+/.agents/skills/nk-upgrade
+/.agents/skills/nullkomma-r-package-development
 /.mcp.json
 /.nvim.lua
+/.Rprofile
 /.vscode/extensions.json
 /.vscode/mcp.json
 /.vscode/settings.json
-# nullkomma:git:end
