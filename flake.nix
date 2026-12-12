@@ -23,5 +23,8 @@
         domain = "maxheld.de";
         worker = "elf";
       };
+      perSystem.treefmt.settings.formatter.jarl.excludes = [
+        "inst/templates/*"
+      ];
     };
 }
