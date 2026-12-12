@@ -15,7 +15,6 @@
     inputs.nullkomma.lib.mkFlake { inherit inputs; } {
       nullkomma.r = {
         enable = true;
-        nonNix.enable = true;
         pkgdown.brand.enable = true;
       };
       nullkomma.brand = inputs.maxheld;
