@@ -1,1 +1,0 @@
-/nix/store/jyqikfh7009hi8filvc4wh8ky178chng-nullkomma-links/.Rprofile
