@@ -16,5 +16,7 @@ export(test_pkg_installed)
 export(test_pkg_installed_but_not_via_loadall)
 export(transform_with_generated)
 export(use_ex_file)
-importFrom(checkmate,makeExpectation)
-importFrom(checkmate,vname)
+importFrom(checkmate,
+  makeExpectation,
+  vname
+)
