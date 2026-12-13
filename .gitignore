@@ -18,12 +18,12 @@ result-*
 .direnv/
 /.nullkomma/cloudflare/
 /.nullkomma/gcroots/
+/.Rprofile
 /.agents/skills/nk-audit-output
 /.agents/skills/nk-upgrade
 /.agents/skills/nullkomma-r-package-development
 /.mcp.json
 /.nvim.lua
-/.Rprofile
 /.vscode/extensions.json
 /.vscode/mcp.json
 /.vscode/settings.json

@@ -1,12 +1,10 @@
 ^.*\.Rproj$
-^\.Rproj\.user$
 
 ^[.](?!aspell(/|$)|Rinstignore$)
 [.]nix$
 ^flake[.]lock$
 ^AGENTS[.]md$
 ^result(-.*)?$
-^docs$
 ^pkgdown$
 ^coverage[.]xml$
 ^pkg[.]lock$
